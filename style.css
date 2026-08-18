@@ -1,0 +1,39 @@
+/* ================= CSS (डिज़ाइन) ================= */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+body { background-color: #f4f7f6; color: #333; }
+
+/* Header & Navigation */
+header { background-color: #0056b3; color: white; padding: 15px 20px; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+header h1 { font-size: 28px; margin-bottom: 10px; }
+nav { background-color: #004494; padding: 10px; text-align: center; }
+nav a { color: white; text-decoration: none; margin: 0 15px; font-weight: bold; font-size: 16px; transition: 0.3s; }
+nav a:hover { color: #ffeb3b; }
+
+/* Main Content Grid */
+.container { max-width: 1200px; margin: 20px auto; padding: 0 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+
+.box { background: white; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); overflow: hidden; }
+.box-header { background: #d9534f; color: white; padding: 12px; font-size: 18px; font-weight: bold; text-align: center; }
+.box-header.jobs { background: #5cb85c; }
+.box-header.results { background: #f0ad4e; }
+.box-header.admissions { background: #0275d8; }
+
+.box ul { list-style: none; padding: 15px; }
+.box ul li { padding: 10px 0; border-bottom: 1px dashed #ccc; }
+.box ul li a { text-decoration: none; color: #0056b3; font-weight: 500; }
+.box ul li a:hover { color: #d9534f; }
+
+/* Footer */
+footer { background: #333; color: white; text-align: center; padding: 20px; margin-top: 40px; }
+
+/* ================= Chatbot CSS ================= */
+.chat-widget { position: fixed; bottom: 20px; right: 20px; width: 300px; background: white; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.2); border: 1px solid #ccc; display: flex; flex-direction: column; overflow: hidden; z-index: 1000; }
+.chat-header { background: #0056b3; color: white; padding: 15px; font-weight: bold; text-align: center; cursor: pointer; }
+.chat-body { height: 250px; padding: 10px; overflow-y: auto; background: #f9f9f9; display: flex; flex-direction: column; gap: 10px; }
+.chat-input { display: flex; border-top: 1px solid #ccc; }
+.chat-input input { flex: 1; padding: 10px; border: none; outline: none; }
+.chat-input button { padding: 10px 15px; background: #0056b3; color: white; border: none; cursor: pointer; font-weight: bold; }
+
+.message { max-width: 80%; padding: 8px 12px; border-radius: 15px; font-size: 14px; }
+.bot-message { background: #e0e0e0; align-self: flex-start; border-bottom-left-radius: 2px; }
+.user-message { background: #0056b3; color: white; align-self: flex-end; border-bottom-right-radius: 2px; }
